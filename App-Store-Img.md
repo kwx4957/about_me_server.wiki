@@ -1,0 +1,6 @@
+![image](https://github.com/kwx4957/about_me_server/assets/33277725/607e1f6c-592e-49f1-9af3-bf973f454177)
+![image](https://github.com/kwx4957/about_me_server/assets/33277725/6d4c681b-3112-43d4-8d9d-b4754d6309ed)
+![image](https://github.com/kwx4957/about_me_server/assets/33277725/567bca33-49cc-44af-8f20-f6dc5ff94ceb)
+![image](https://github.com/kwx4957/about_me_server/assets/33277725/abd448d1-26ae-4665-acfb-5035911d8b81)
+![image](https://github.com/kwx4957/about_me_server/assets/33277725/784593f4-997e-46ad-9de3-2c792022049c)
+![image](https://github.com/kwx4957/about_me_server/assets/33277725/e8959e2d-331a-4b64-a7e0-ed2b7298840b)
